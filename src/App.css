@@ -1,0 +1,7 @@
+.parent {
+  margin-top: 20px;      /* space under upload */
+  text-align: left;      /* align SVG left */
+  width: fit-content;    /* prevents auto-centering */
+  display: block;        /* ensures left alignment */
+  margin-left: 0;        /* anchor to left edge */
+}
